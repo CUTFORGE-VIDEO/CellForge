@@ -1,0 +1,42 @@
+{
+  "name": "@cellforge/desktop",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Application desktop CellForge (Electron) pour Windows 11, macOS et Linux",
+  "type": "module",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "smoke:recovery": "node scripts/recovery-smoke.mjs",
+    "smoke:roundtrip": "node scripts/roundtrip-smoke.mjs",
+    "smoke:find": "node scripts/find-smoke.mjs",
+    "smoke:model": "node scripts/model-smoke.mjs",
+    "smoke:corpus": "node scripts/corpus-smoke.mjs",
+    "print:pdf": "node scripts/print-pdf.mjs",
+    "smoke:packaged": "node scripts/packaged-smoke.mjs",
+    "start": "electron .",
+    "typecheck": "tsc -p tsconfig.main.json && tsc -p tsconfig.renderer.json && tsc -p tsconfig.test.json",
+    "package:win": "node scripts/package.mjs win",
+    "package:mac": "node scripts/package.mjs mac",
+    "package:linux": "node scripts/package.mjs linux"
+  },
+  "devDependencies": {
+    "@cellforge/engine": "workspace:*",
+    "@cellforge/grid-ui": "workspace:*",
+    "@cellforge/model": "workspace:*",
+    "@cellforge/xlsx-io": "workspace:*",
+    "@types/node": "^22.20.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

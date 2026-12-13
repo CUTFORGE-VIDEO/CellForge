@@ -1,0 +1,66 @@
+name: "Bug Report / Signaler un bug"
+description: "Report a bug or .xlsx compatibility issue in CellForge (EN / FR)"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! You can write in **English or French**.
+        Merci pour votre signalement ! Vous pouvez rédiger en **français ou en anglais**.
+
+  - type: input
+    id: version
+    attributes:
+      label: "CellForge Version"
+      description: "Shown in the app header badge (e.g. v1.1.1)"
+      placeholder: "v1.1.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: "Operating System / Système"
+      options:
+        - "macOS (Apple Silicon)"
+        - "macOS (Intel)"
+        - "Windows 11"
+        - "Linux"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area / Domaine"
+      options:
+        - ".xlsx Import / Export / Compatibility"
+        - "Formulas / Calculation Engine"
+        - "UI / Grid / Shortcuts"
+        - "Charts / Pivot Tables / Sparklines"
+        - "PDF / CSV Export"
+        - "Auto-Updater / Installation"
+        - "Other / Autre"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description & Steps to Reproduce / Description et étapes"
+      description: "What happened, what you expected, and how to reproduce the issue."
+      placeholder: |
+        1. Open workbook ...
+        2. Perform action ...
+        3. Observed behavior: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: compat_report
+    attributes:
+      label: "Compatibility Report / Logs (optional)"
+      description: "Paste any Compatibility Report warnings or console errors if relevant."
+    validations:
+      required: false

@@ -1,0 +1,32 @@
+packages:
+  - apps/*
+  - packages/*
+
+# Dependency install scripts. pnpm blocks them by default, so each one is named
+# with a decision: `esbuild` places the platform binary the preload bundle needs,
+# while the electron-builder extras only fetch tooling for packaging targets this
+# project does not use (Squirrel and .NET installers, protobuf codegen).
+onlyBuiltDependencies:
+  - electron
+  - esbuild
+
+allowBuilds:
+  electron: true
+  esbuild: true
+  electron-winstaller: false
+  protobufjs: false
+
+minimumReleaseAgeExclude:
+  - electron@45.6.0
+  - tar@8.1.0
+  - undici@7.30.3
+
+# Transitive security overrides (build/packaging toolchain only; keeps `pnpm audit` clean).
+overrides:
+  'cross-spawn@>=7.0.0 <7.1.0': '^7.1.2'
+  'fast-uri@>=3.0.0 <3.1.9': '^3.1.9'
+  'undici@>=6.5.0 <6.29.1': '^6.29.1'
+  'undici@>=7.0.0 <7.30.1': '^7.30.3'
+  'minimatch@<11.0.8': '^11.0.10'
+  'tar@<8.0.2': '^8.1.0'
+  'glob@<=14.0.5': '^14.0.6'

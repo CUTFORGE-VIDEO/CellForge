@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Compatibility Matrix / Matrice de compatibilité"
+    url: "https://github.com/CUTFORGE-VIDEO/CellForge/blob/master/docs/COMPATIBILITY.md"
+    about: "Check what .xlsx features are preserved, degraded, or unsupported."
+  - name: "User Guide / Guide utilisateur"
+    url: "https://github.com/CUTFORGE-VIDEO/CellForge/blob/master/docs/UTILISATION.md"
+    about: "Step-by-step usage guide and FAQ."

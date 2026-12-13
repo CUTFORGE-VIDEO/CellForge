@@ -1,0 +1,26 @@
+name: "Feature Request / Suggestion"
+description: "Suggest a new feature or Excel parity improvement for CellForge (EN / FR)"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in **English or French**.
+        Vous pouvez rédiger en **français ou en anglais**.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Use Case / Besoin"
+      description: "Describe the spreadsheet workflow or feature you would like."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Proposed Solution / Solution envisagée"
+      description: "How should this feature work?"
+    validations:
+      required: false
